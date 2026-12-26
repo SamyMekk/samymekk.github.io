@@ -200,3 +200,9 @@ article .teach-tabs{display:flex;gap:6px;flex-wrap:wrap}
 #home .hero h1{font-size:clamp(34px,4.6vw,50px);letter-spacing:-.025em}
 #home .story a{font:inherit;text-decoration:underline;text-underline-offset:3px}
 #home .story a:focus-visible{outline:2px solid #145552;outline-offset:3px}
+
+@font-face{font-family:AcademicIcons;src:url("assets/fonts/academicons.woff") format("woff");font-display:block}
+@font-face{font-family:SocialIcons;src:url("assets/fonts/fa-brands-400.woff") format("woff");font-display:block}
+#contact .profiles a{display:inline-flex;align-items:center;gap:8px;padding:10px 14px}
+.profile-icon{font:normal 18px/1 AcademicIcons;flex:none}
+.profile-icon.brand-icon{font-family:SocialIcons}
